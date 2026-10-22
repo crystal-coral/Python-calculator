@@ -9,3 +9,30 @@ def multiply(a,b):
 
 def divide(a,b):
 	return a/b
+
+def main():
+
+	print("=== Calculator program ===")
+	while True:
+		a=float(input("\nFirst number: "))
+		operator=input("Operator (+ - * /): ")
+		b=float(input("Second number: "))
+
+		if operator=="+":
+			print(f"{a} + {b} = {add(a,b)}")
+		elif operator=="-":
+			print(f"{a} - {b} = {subtract(a,b)}")
+		elif operator=="*":
+			print(f"{a} * {b} = {multiply(a,b)}")
+		elif operator=="/":
+			print(f"{a} / {b} = {divide(a,b)}")
+		else:
+			print(f"Unknown operator: \"{operator}\"")
+
+		choice=input("type y to continue, and x to quit: ").lower()
+		if choice=="x":
+			break
+
+if __name__ == "__main__":
+	main()
+							
