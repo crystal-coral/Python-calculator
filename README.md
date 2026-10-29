@@ -1,3 +1,3 @@
 # Calculator lab project
 ## How to run it
-Run: python3 calculator.py
+run ./run.sh (checks python 3 prerequisite)
