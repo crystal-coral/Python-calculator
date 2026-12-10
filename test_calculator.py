@@ -1,4 +1,5 @@
-from calculator import add, subtract, multiply, divide, circleArea
+from calculator import add, subtract, multiply, divide, modulus, circleArea
+# Arrange, Act, Assert
 
 def test_add():
     assert add(2,3)==5
@@ -12,13 +13,13 @@ def test_multiply():
 def test_divide():
     assert divide(6,2)==3
 
+def test_modulus():
+    assert modulus(4,0)=="Error"
+    assert modulus(9,8)==1
+
 def test_divide_uneven():
-    # Arrange
-    a, b = 5, 2
-    # Act
-    result = divide(a, b)
-    # Assert
-    assert result == 2.5
+    assert divide(5,2)==2.5
 
 def test_circleArea():
     assert circleArea(-4) == "Error"
+    assert 28<circleArea(3)<29
