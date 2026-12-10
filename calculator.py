@@ -12,6 +12,11 @@ def multiply(a,b):
 def divide(a,b):
 	return a/b
 
+def circleArea(r):
+	if r>=0:
+		return 3.1415 * r * r
+	return "NaN"
+
 def main():
 
 	print("=== Calculator program ===")
