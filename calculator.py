@@ -15,7 +15,7 @@ def divide(a,b):
 def circleArea(r):
 	if r>=0:
 		return 3.1415 * r * r
-	return "NaN"
+	return "Error"
 
 def main():
 
