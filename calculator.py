@@ -12,6 +12,11 @@ def multiply(a,b):
 def divide(a,b):
 	return a/b
 
+def modulus(a,b):
+	if a>=0 and b>0:
+		return a%b
+	return "Error"
+
 def circleArea(r):
 	if r>=0:
 		return 3.1415 * r * r
